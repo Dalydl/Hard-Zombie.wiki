@@ -1,1 +1,9 @@
-Welcome to the Hard-Zombie wiki!
+### Главы:
+- [Основа](https://github.com/Dalydl/Hard-Zombie/wiki/Основа)
+- [Конфиг](https://github.com/Dalydl/Hard-Zombie/wiki/Конфиг)
+- Изменения
+
+### Chapters:
+- The basis
+- Configuration
+- Changes
