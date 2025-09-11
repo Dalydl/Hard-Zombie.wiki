@@ -1,5 +1,5 @@
 ### Главы:
-- Основа
+- [Основа](https://github.com/Dalydl/Hard-Zombie/wiki/Основа)
 - Конфиг
 - Изменения
 
