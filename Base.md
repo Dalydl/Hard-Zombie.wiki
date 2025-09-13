@@ -6,16 +6,16 @@ Maximum: 10
 
 
 ## Four new items
-### A fragment of the heart of health
+### Shard Health heart
 Drops out of zombies with a 1% chance of 1 to 2 pieces.
 
-### Heart of Health
+### Health heart
 It is made from 4 health heart shards. You can knock out a dead player who has more than 20 health (for anti-pharm hearts), the deceased player will have 1 less heart. Maximum hp value: 40 (10 used hearts), more details in the "config".
 
-### Splinter of the heart of complexity
+### Shard difficulty heart
 Up to 5 pieces fall out of the spawner. 
 
-### The heart of complexity
+### Difficutly heart
 It is made of 4 difficulty heart shards. With a 60% chance, it can lower the difficulty from 0 to 2 and increase it from 0 to 2 with a 40% chance. If 0 falls, there will be a message indicating that the use of the item takes 0.05 seconds.
 
 ## Zombie Recycling
