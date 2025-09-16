@@ -18,6 +18,10 @@ Up to 5 pieces fall out of the spawner.
 ### Difficulty heart
 It is made of 4 difficulty heart shards. With a 60% chance, it can lower the difficulty from 0 to 2 and increase it from 0 to 2 with a 40% chance. If 0 falls, there will be a message indicating that the time to use the item is 0.05 seconds.
 
+## New ore
+### Power ore (deepslate power ore)
+Will spawn from 40 to -40 in height, approximately 10 pieces per spawn. 1-2 shard fist fall from it.
+
 ## Zombie Recycling
 Zombies drop slime, ender pearls, gunpowder, thread, bone and all the usual loot from zombies. 
 
