@@ -1,17 +1,21 @@
-### Минимальная сложность
+### Minimum difficulty
 zombie_difficulty_min = 0
 
-### Максимальная сложность
+### Maximum difficulty
 zombie_difficulty_max = 10
 
-### Минимальное время для увеличения сложности (в секундах)
+### Minimum time to increase the difficulty (in seconds)
 min_time = 600
-600 секунд = 10 минут: 60 (секунд в минуте) x 10 (минут)
+600 seconds = 10 minutes: 60 (seconds per minute) x 10 (minutes)
 
-### Максимальное время для увеличения сложности (в секундах)
+### Maximum time to increase the difficulty (in seconds)
 max_time = 3600
-3600 = 60 минут/час: 60 (секунд в минуте) x 60 (минут) x 1 (часов)
-### Максимальное здоровье у игрока
+3600 = 60 minutes/hour: 60 (seconds per minute) x 60 (minutes) x 1 (hours)
+### Maximum player Health
 max_heart_limit = 40
-40 - 20 = 20 здоровья. Значит у игрока максимум будет двойная строчка здоровья
+40 - 20 = 20 health. This means that the player will have a maximum of double health
 
+
+### Maximum damage 
+max_damage = 5
+At maximum attack, the player will land 3 hearts instead of 0.5
