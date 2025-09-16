@@ -15,8 +15,8 @@ It is made from 4 health heart shards. You can knock out a dead player who has m
 ### Shard difficulty heart
 Up to 5 pieces fall out of the spawner. 
 
-### Difficutly heart
-It is made of 4 difficulty heart shards. With a 60% chance, it can lower the difficulty from 0 to 2 and increase it from 0 to 2 with a 40% chance. If 0 falls, there will be a message indicating that the use of the item takes 0.05 seconds.
+### Difficulty heart
+It is made of 4 difficulty heart shards. With a 60% chance, it can lower the difficulty from 0 to 2 and increase it from 0 to 2 with a 40% chance. If 0 falls, there will be a message indicating that the time to use the item is 0.05 seconds.
 
 ## Zombie Recycling
 Zombies drop slime, ender pearls, gunpowder, thread, bone and all the usual loot from zombies. 
@@ -26,8 +26,12 @@ Within a radius of 64 blocks, they can sense the player through the walls and wa
 
 ### Spawn
 Now the light level does not prevent zombies from spawning.
-### Little zombie
 
+### Little zombie
 Spawn of small zombies is disabled
+
+### Nezer
+Piggybacks attack the player automatically
+
 ### Other monsters
 Apart from zombies, no one else will spawn.
